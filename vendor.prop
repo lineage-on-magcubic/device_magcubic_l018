@@ -24,3 +24,6 @@ ro.recovery.batteryless=true
 
 # Wifi
 wifi.direct.interface=p2p-dev-wlan0
+
+# Zygote
+zygote.critical_window.minute=10
