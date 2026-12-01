@@ -8,6 +8,9 @@ on boot
     chown system system /sys/class/thermal/thermal_zone0/mode
     chmod 0660 /sys/class/thermal/thermal_zone0/mode
 
+    # Multi-Gen LRU
+    write /sys/kernel/mm/lru_gen/enabled 1
+
     # Display
     write /sys/class/disp/disp/attr/runtime_enable 1
     # CPU hotplug
