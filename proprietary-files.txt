@@ -91,6 +91,12 @@ vendor/lib/vendor.display.config@1.0.so:vendor/lib/vendor.display.config@1.0-v34
 vendor/lib/hw/hdmi_cec.hermes.so
 vendor/lib/hw/tv_input.hermes.so
 
+# Kernel
+vendor/etc/bpf-override/gpuWork.o
+vendor/etc/bpf-override/netd.o
+vendor/etc/bpf-remove/offload@btf.o
+vendor/etc/bpf-remove/timeInState.o
+
 # Keymint
 vendor/bin/hw/android.hardware.security.keymint@3.0-service-aw
 vendor/etc/init/android.hardware.security.keymint@3.0-service-aw.rc
