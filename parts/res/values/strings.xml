@@ -1,0 +1,15 @@
+<!--
+    SPDX-FileCopyrightText: The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <string name="app_name">Projection</string>
+
+    <string name="orientation">Installation mode</string>
+    <string name="project_mode_1">Front projection</string>
+    <string name="project_mode_2">Ceiling projection</string>
+
+    <string name="keystone">Keystone</string>
+    <string name="manual_keystone">Manual Keystone</string>
+    <string name="reset_keystone">Reset to defaults</string>
+</resources>

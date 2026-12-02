@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<androidx.preference.PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:title="@string/app_name">
+
+    <androidx.preference.ListPreference
+        android:key="orientation"
+        android:title="@string/orientation"
+        android:entries="@array/orientation_entries"
+        android:entryValues="@array/orientation_values"
+        android:defaultValue="normal"
+        app:useSimpleSummaryProvider="true" />
+
+    <androidx.preference.PreferenceCategory
+        android:key="keystone_category"
+        android:title="@string/keystone">
+
+        <androidx.preference.Preference
+            android:key="manual_keystone"
+            android:title="@string/manual_keystone">
+            <intent
+                android:targetPackage="org.lineageos.projection"
+                android:targetClass="org.lineageos.projection.keystone.KeystoneActivity" />
+        </androidx.preference.Preference>
+
+        <androidx.preference.Preference
+            android:key="reset_keystone"
+            android:title="@string/reset_keystone" />
+    </androidx.preference.PreferenceCategory>
+</androidx.preference.PreferenceScreen>
