@@ -15,6 +15,11 @@ android_app {
     privileged: true,
     system_ext_specific: true,
 
+    optimize: {
+        enabled: true,
+        proguard_flags_files: ["proguard.flags"],
+    },
+
     static_libs: [
         "androidx.appcompat_appcompat",
         "androidx.fragment_fragment",

@@ -60,3 +60,7 @@ on boot
     chown bluetooth net_bt_admin /sys/devices/platform/aic-bsp/rfkill/rfkill1/state
     chown bluetooth net_bt_admin /sys/devices/platform/aic-bsp/rfkill/rfkill1/type
     chown bluetooth net_bt_admin /dev/aicbt_dev
+
+    # focus control
+    chmod 666 /sys/devices/platform/motor_ctr/motor_ctrl
+    chown system system /sys/devices/platform/motor_ctr/motor_ctrl

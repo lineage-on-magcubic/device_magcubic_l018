@@ -146,6 +146,9 @@ PRODUCT_PACKAGES += \
     L018FrameworksOverlay \
     L018WifiOverlay
 
+PRODUCT_PACKAGES += \
+    L018LineageSDKOverlay
+
 # Partitions
 PRODUCT_USE_DYNAMIC_PARTITIONS := true
 
